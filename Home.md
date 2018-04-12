@@ -38,7 +38,7 @@ class TestClass
 ```
 After instantiating `WpCapsule` class, you can now pull data from database. It works very similar like you do with Laravel's ORM.  
 
-1. Define your Model  
+**1. Define your Model**  
 ```php
 <?php
 
@@ -53,7 +53,7 @@ class User extends Model
 }
 
 ```
-2. Use the Model somewhere in your class.
+**2. Use the Model somewhere in your class.**
 ```php
 <?php
 
