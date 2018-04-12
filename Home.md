@@ -9,7 +9,8 @@ You should have knowledge on PSR-4 Standard, Composer and of course, WordPress P
 1. PSR-4 - Your plugin must in PSR-4 coding standard.
 2. Composer
 3. PHP 7.x
-
+### Installation
+Install this package using composer: composer require composer require crazymeeks/wp-capsule
 ### Usage
 Please make sure you called `plugins_loaded` hook of WordPress to avoid unnecessary errors.  
 
