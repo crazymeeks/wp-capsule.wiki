@@ -11,7 +11,7 @@ You should have knowledge on PSR-4 Standard, Composer and of course, WordPress P
 3. PHP 7.x
 
 ### Usage
-Please make sure you called `plugins_loaded` hook of WordPress avoid unnecessary errors.  
+Please make sure you called `plugins_loaded` hook of WordPress to avoid unnecessary errors.  
 
 Use `Crazymeeks\WpCapsule` class.  
 ```php
@@ -36,7 +36,7 @@ class TestClass
      }
 }
 ```
-After instantiating WpCapsule class, you can now pull data from database. It works very similar like you do with Laravel's ORM.  
+After instantiating `WpCapsule` class, you can now pull data from database. It works very similar like you do with Laravel's ORM.  
 
 1. Define your Model  
 ```php
